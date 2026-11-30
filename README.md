@@ -1,18 +1,19 @@
 <!-- ═══════════════ ENCABEZADO ═══════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=230&section=header&text=Carlo%20Aldemar%20Garc%C3%ADa&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Full%20Stack&descSize=20&descAlignY=60&animation=fadeIn" alt="Carlo Aldemar García — Desarrollador Full Stack" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=230&section=header&text=Carlo%20Aldemar%20Garc%C3%ADa&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Full%20Stack%20Junior%20%C2%B7%20Aprendiz%20SENA&descSize=20&descAlignY=60&animation=fadeIn" alt="Carlo Aldemar García — Desarrollador Full Stack Junior · Aprendiz SENA" />
 
 <a href="https://github.com/aldemarferreira347-creator">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=06B6D4&center=true&vCenter=true&width=720&lines=Construyo+sistemas+de+gesti%C3%B3n+de+principio+a+fin;Laravel+%C2%B7+React+%C2%B7+Node.js+%C2%B7+Flutter+%C2%B7+Django;Roles+y+permisos%2C+pagos+en+l%C3%ADnea+y+reportes;Aprendiendo+y+construyendo+todos+los+d%C3%ADas" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=06B6D4&center=true&vCenter=true&width=760&lines=2+sistemas+web+en+producci%C3%B3n;Gestor+de+la+F%C3%A1brica+de+Software+%C2%B7+SENA+Empresa;Laravel+%C2%B7+Django+%C2%B7+React+%C2%B7+Flutter;Roles%2C+pagos+en+l%C3%ADnea+y+reportes;Pruebas+automatizadas+y+despliegue" alt="Texto animado" />
 </a>
 
 <br>
 
 ![Colombia](https://img.shields.io/badge/📍_Colombia-1E3A8A?style=for-the-badge)
-![Full Stack](https://img.shields.io/badge/💼_Full_Stack-0F172A?style=for-the-badge)
-![Disponible](https://img.shields.io/badge/🟢_Abierto_a_oportunidades-065F46?style=for-the-badge)
-<a href="mailto:carloferreiraag@gmail.com"><img src="https://img.shields.io/badge/📧_Contacto-D14836?style=for-the-badge" alt="Correo"></a>
+![Full Stack](https://img.shields.io/badge/💼_Full_Stack_Junior-0F172A?style=for-the-badge)
+![SENA](https://img.shields.io/badge/🎓_Aprendiz_SENA_·_ADSO-39A900?style=for-the-badge)
+![Disponible](https://img.shields.io/badge/🟢_Disponible_para_contrato_de_aprendizaje-065F46?style=for-the-badge)
+<a href="mailto:aldemarferreira347@gmail.com"><img src="https://img.shields.io/badge/📧_Contacto-D14836?style=for-the-badge" alt="Correo"></a>
 
 </div>
 
@@ -21,9 +22,14 @@
 <!-- ═══════════════ SOBRE MÍ ═══════════════ -->
 ## 👨‍💻 Sobre mí
 
-Soy desarrollador de software y me gusta construir sistemas completos: la base de datos, las reglas de negocio, la API y la interfaz. Mis proyectos son aplicaciones reales de gestión, con **usuarios y roles, pagos en línea, reportes en PDF y Excel, notificaciones y pruebas automatizadas**.
+Soy aprendiz de **Tecnología en Análisis y Desarrollo de Software del SENA** (6.º de 7 trimestres) y **Gestor de la Fábrica de Software de SENA Empresa (Etapa 48)**. Me gusta construir sistemas completos: la base de datos, las reglas de negocio, la API y la interfaz, hasta dejarlos en producción.
 
-Cuando migro o construyo algo, verifico las reglas de negocio contra los datos reales del cliente. En uno de mis sistemas, por ejemplo, validé cada fórmula de cuotas, mora y ganancia contra el Excel original antes de darla por buena.
+Tengo **dos sistemas web en producción** desarrollados de principio a fin:
+
+- 🏭 **[Gestor de la Fábrica de Software](https://gestor-fabrica.wasmer.app/)**: Django 6 + MySQL, con **165 pruebas automatizadas**
+- 🏡 **[Inmobiliaria García](https://inmobiliariagarcia.wasmer.app/)**: Laravel 13 + MySQL, con pagos en línea por **Stripe**
+
+Busco una empresa patrocinadora para mi **etapa productiva mediante contrato de aprendizaje**, en modalidad presencial, remota o con traslado.
 
 <table>
 <tr>
@@ -31,20 +37,22 @@ Cuando migro o construyo algo, verifico las reglas de negocio contra los datos r
 
 ### 🎯 Lo que hago
 - Aplicaciones web de gestión con panel por roles
-- Apps móviles multiplataforma con backend serverless
+- Apps móviles multiplataforma con Firebase
 - APIs REST seguras con autenticación y validación
 - Integración de pagos, correo y servicios de IA
 - Reportes exportables (PDF y Excel)
+- Despliegue en producción con HTTPS
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧭 Cómo trabajo
-- Código organizado por capas (controladores, servicios, repositorios)
+- Requerimientos con historias de usuario y UML
+- Código organizado por capas (controladores, servicios, políticas)
 - Seguridad desde el diseño: roles, auditoría, límite de peticiones
-- Pruebas con **PHPUnit**, **Jest** y **flutter test**
-- Documentación del plan y del estado de cada proyecto
-- Control de versiones con Git, un commit por fase
+- Pruebas con **PHPUnit**, **Django TestCase** y **flutter test**
+- Git con Conventional Commits, un commit por fase
+- Desarrollo asistido por IA (Claude Code) para planificar, revisar y probar
 
 </td>
 </tr>
@@ -59,11 +67,11 @@ Cuando migro o construyo algo, verifico las reglas de negocio contra los datos r
 
 | | |
 |:--|:--|
-| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,python,django,java,spring,ts&perline=9" alt="Backend" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite,alpinejs&perline=9" alt="Frontend" /> |
-| **Móvil** | <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift&perline=9" alt="Móvil" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel,python,django,nodejs,express,java,spring,ts&perline=9" alt="Backend" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite&perline=9" alt="Frontend" /> |
+| **Móvil** | <img src="https://skillicons.dev/icons?i=flutter,dart&perline=9" alt="Móvil" /> |
 | **Datos y nube** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,sqlite&perline=9" alt="Datos y nube" /> |
-| **Herramientas** | <img src="https://skillicons.dev/icons?i=git,github,docker,npm,composer,postman,vscode&perline=9" alt="Herramientas" /> |
+| **Herramientas** | <img src="https://skillicons.dev/icons?i=git,github,docker,npm,composer,vscode&perline=9" alt="Herramientas" /> |
 
 </div>
 
@@ -74,20 +82,18 @@ Cuando migro o construyo algo, verifico las reglas de negocio contra los datos r
 
 | Tecnología | Lo que he construido con ella |
 |---|---|
-| **Laravel 13 + Filament 3** | Sistema de microcréditos: clientes, préstamos, cronograma de cuotas, kardex de cuentas, importación masiva desde hojas de cálculo y solicitudes mediante enlaces firmados |
-| **Laravel + Blade + Breeze** | Plataforma inmobiliaria con catálogo, filtros, favoritos y matriz de permisos por rol |
-| **Spatie (Permission y Activitylog)** | Control de acceso por roles y auditoría de cambios |
+| **Django 6 + MySQL** | Gestor de la Fábrica de Software de SENA Empresa (en producción): fichas de proyecto, tickets, reuniones, calificación con semáforo y bitácora inalterable |
+| **Laravel 13 + Blade** | Plataforma inmobiliaria (en producción): catálogo con filtros, favoritos, roles con matriz de permisos y migración desde PHP nativo |
+| **Stripe** | Pagos con tarjeta y webhooks; control de concurrencia para impedir ventas duplicadas |
 | **React 19 + Tailwind CSS 4** | Interfaces por rol (cliente, asesor y administrador), formularios y flujo de pagos |
-| **Node.js + Express 5** | API REST con JWT en cookies seguras, `helmet`, límite de peticiones, validación y tareas programadas con `node-cron` |
+| **Node.js + Express 5** | API REST con JWT en cookies httpOnly, `helmet`, límite de peticiones y validación |
 | **MongoDB + Mongoose** | Modelo de inmuebles, citas, reservas, contratos, ventas y auditoría |
-| **Stripe** | Pagos, tarjetas guardadas y webhooks con verificación de firma |
-| **Flutter + Dart** | App móvil multi-barbería con cuatro roles, citas pagadas, productos y calificaciones |
-| **Firebase** | Auth, Firestore, Storage, mensajería push y App Check, con reglas de seguridad propias |
-| **Cloud Functions + TypeScript** | Lógica de pagos, reembolsos, mensualidades y recordatorios automáticos |
-| **Django + HTMX** | Plataformas educativas con repetición espaciada, ejercicios de código y progreso por usuario |
-| **Spring Boot + Docker** | Plataforma de estudio de Spring Boot con Maven y `docker-compose` |
-| **IA generativa (Gemini)** | Chatbot asistente, búsqueda de inmuebles en lenguaje natural y generación de descripciones |
-| **PHPUnit · Jest · flutter test** | Pruebas unitarias y de integración en los proyectos principales |
+| **Flutter + Dart** | App móvil multi-barbería con cuatro roles, citas pagadas y recordatorios locales |
+| **Firebase** | Auth, Firestore y Storage, con reglas de seguridad propias respaldadas por 141 pruebas |
+| **Django + HTMX** | Plataforma educativa con repetición espaciada (Leitner), 21 niveles y 2.577 preguntas |
+| **ReportLab · openpyxl · PDF/Excel** | Reportes y exportaciones con límites de memoria medidos |
+| **IA generativa (Gemini)** | Asistente para inmuebles y taller de depuración de código para estudiantes |
+| **Wasmer** | Despliegue en producción de los sistemas Django y Laravel, con correo SMTP y tareas programadas |
 
 </details>
 
@@ -96,17 +102,42 @@ Cuando migro o construyo algo, verifico las reglas de negocio contra los datos r
 <!-- ═══════════════ PROYECTOS ═══════════════ -->
 ## 🚀 Proyectos destacados
 
+### 🏭 Gestor de la Fábrica de Software · SENA Empresa (Etapa 48)
+<a href="https://gestor-fabrica.wasmer.app/"><img src="https://img.shields.io/badge/🌐_En_producción-gestor--fabrica.wasmer.app-0E7490?style=flat-square" alt="Sitio en producción" /></a>
+
+Sistema que desarrollé como **Gestor de la Fábrica de Software** para administrar los equipos de proyecto formativo de las fichas 3230026 y 3288036.
+- Fichas de proyecto, contratos de datos, resúmenes semanales, tickets, reuniones y **calificación con semáforo**
+- **165 pruebas automatizadas** sobre 17 modelos de datos, con auditoría de los flujos de cada rol
+- Bloqueo escalonado de intentos de acceso (django-axes), contraseñas con **Argon2** y recuperación con código por correo
+- **Bitácora inalterable** como evidencia y exportación a PDF y Excel
+- Alertas automáticas de reunión 30 min, 5 min y a la hora del evento (tareas programadas + SMTP)
+- Índices SQL, calificación en lote y archivos estáticos comprimidos (WhiteNoise)
+
+`Django 6` `MySQL 8.4` `Tailwind CSS 4` `SMTP` `Wasmer` *(repositorio privado)*
+
+### 🏡 Inmobiliaria García · Laravel
+<a href="https://inmobiliariagarcia.wasmer.app/"><img src="https://img.shields.io/badge/🌐_En_producción-inmobiliariagarcia.wasmer.app-0E7490?style=flat-square" alt="Sitio en producción" /></a>
+
+Migración de un MVP en PHP nativo a **Laravel 13** que conserva su identidad visual y sus reglas de negocio. Son 111 commits.
+- Usuarios con roles (administrador, asesor y cliente), **matriz de permisos** y cierre de sesión por inactividad
+- Catálogo público con filtros, favoritos y galería de imágenes
+- Pagos con **Stripe** (tarjeta y webhooks), con control de concurrencia para impedir ventas duplicadas
+- Reportes en **PDF y Excel** con topes medidos a 128 MB de memoria
+- 26 archivos de pruebas con **PHPUnit**
+
+`Laravel 13` `PHP 8` `MySQL` `Blade` `Tailwind CSS 4` `Stripe` `PHPUnit`
+
 <div align="center">
 
-<a href="https://github.com/aldemarferreira347-creator/Barber_flutter">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=aldemarferreira347-creator&repo=Barber_flutter&theme=tokyonight&hide_border=true" alt="Barber Flutter" />
+<a href="https://github.com/aldemarferreira347-creator/inmobiliariaLaravel">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=aldemarferreira347-creator&repo=inmobiliariaLaravel&theme=tokyonight&hide_border=true" alt="Inmobiliaria Laravel" />
 </a>
 <a href="https://github.com/aldemarferreira347-creator/inmobiliariaReact">
   <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=aldemarferreira347-creator&repo=inmobiliariaReact&theme=tokyonight&hide_border=true" alt="Inmobiliaria React" />
 </a>
 <br>
-<a href="https://github.com/aldemarferreira347-creator/inmobiliariaLaravel">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=aldemarferreira347-creator&repo=inmobiliariaLaravel&theme=tokyonight&hide_border=true" alt="Inmobiliaria Laravel" />
+<a href="https://github.com/aldemarferreira347-creator/Barber_flutter">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=aldemarferreira347-creator&repo=Barber_flutter&theme=tokyonight&hide_border=true" alt="Barber Flutter" />
 </a>
 <a href="https://github.com/aldemarferreira347-creator/aprendesoft">
   <img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=aldemarferreira347-creator&repo=aprendesoft&theme=tokyonight&hide_border=true" alt="Aprendesoft" />
@@ -114,52 +145,43 @@ Cuando migro o construyo algo, verifico las reglas de negocio contra los datos r
 
 </div>
 
-<br>
-
-### 💈 Barber · App multi-barbería
-Plataforma móvil donde varias barberías conviven con sus dueños, barberos y clientes, supervisadas por un administrador.
-- Reserva y pago de citas con **bloqueo transaccional** del horario, para evitar reservas dobles
-- Recordatorios automáticos, aplazamiento de citas cuando el barbero no regresa y cierre de tienda por eventos externos
-- Productos con código de reclamo, calificaciones y **moderación automática** de comentarios
-- Mensualidad por barbería con periodo de gracia y bloqueo automático
-- Reglas de seguridad de Firestore/Storage y lógica sensible en **Cloud Functions**
-
-`Flutter` `Dart` `Firebase` `Cloud Functions` `TypeScript` `Jest`
-
 ### 🏠 Inmobiliaria · React + Node
-Plataforma inmobiliaria completa con tres paneles: cliente, asesor y administrador.
+Versión alternativa de la plataforma inmobiliaria con tres paneles: cliente, asesor y administrador.
 - API REST con autenticación **JWT en cookies httpOnly**, `helmet` y límite de peticiones
-- Citas con franjas configurables, reservas, contratos y ventas
-- Pagos con **Stripe**, tarjetas guardadas y webhooks
-- Reportes en **PDF y Excel**, estadísticas y auditoría
-- Asistente con **IA (Gemini)**: chatbot y búsqueda de inmuebles en lenguaje natural
+- Citas, reservas, contratos y ventas
+- Pagos con **Stripe**, reportes en PDF y Excel y auditoría
+- Asistente con **IA (Gemini)**
 
 `React 19` `Node.js` `Express 5` `MongoDB` `Stripe` `Tailwind CSS 4`
 
-### 🏡 Inmobiliaria · Laravel
-Migración de un MVP en PHP nativo a Laravel 13, conservando su identidad visual y sus reglas de negocio.
-- Gestión de usuarios con roles, perfil y recuperación de contraseña
-- Catálogo público con filtros, favoritos y galería de imágenes
-- Reportes y gráficas
+### 💈 Barber · App multi-barbería *(proyecto en equipo)*
+App móvil donde varias barberías conviven con sus dueños, barberos y clientes, supervisadas por un administrador.
+- Reserva de citas con **transacciones atómicas** para evitar reservas dobles
+- Reglas de seguridad de Firestore respaldadas por **141 pruebas de reglas**
+- Pago por Nequi con verificación de quien recibe el dinero
+- Recordatorios locales 1 h y 15 min antes de cada cita
+- Contraste AA verificado por pruebas y diseño responsive en modo claro y oscuro
 
-`Laravel 13` `Blade` `Tailwind CSS 4` `MySQL` `Chart.js`
+`Flutter` `Dart` `Firebase` `Firestore` `TypeScript`
 
 ### 📚 Aprendesoft · Plataformas de estudio
-Colección de plataformas educativas, una por tecnología (Django, Laravel y Spring Boot). La de Dart y Flutter aplica **repetición espaciada (método Leitner)** y evaluación de código con 11 tipos de pregunta.
+Aprendo construyendo: para cada tecnología armo mi propia plataforma de estudio.
+- Currículo interactivo de **21 niveles y 2.577 preguntas** con repetición espaciada (método Leitner)
+- Taller de depuración con IA (Gemini) y ejecución segura del código del alumno (análisis AST)
+- Ruta de aprendizaje optimizada de 6 consultas por nivel a un número constante
 
 `Django` `HTMX` `Spring Boot` `Laravel` `Docker`
 
-### 🔒 Sistema de microcréditos *(proyecto privado)*
-Sistema de gestión para una empresa de créditos: clientes, préstamos, cuotas, cuentas de pago, reportes en PDF, importación masiva y formulario público con enlace firmado y autorización de datos personales conforme a la Ley 1581 de 2012. Roles de administrador, sub-administrador y asesor, con auditoría.
-
-`Laravel 13` `Filament 3` `MySQL` `Spatie` `PHPUnit`
-
 <br>
 
-<!-- ═══════════════ RUTA DE APRENDIZAJE ═══════════════ -->
-## 📚 Formación y ruta de aprendizaje
+<!-- ═══════════════ FORMACIÓN ═══════════════ -->
+## 🎓 Formación y certificaciones
 
-Aprendo construyendo. Para cada tecnología nueva armo mi propia plataforma de estudio y la subo a [`aprendesoft`](https://github.com/aldemarferreira347-creator/aprendesoft).
+- **Tecnólogo en Análisis y Desarrollo de Software**: SENA, Centro de Formación Agroindustrial La Angostura (en curso, 6.º de 7 trimestres)
+- **PHP + Laravel: Nivel Junior** (60 h) · **Python + Django: Nivel Junior** (60 h): Instrudev, 2026
+- **Implementación de Soluciones de Inteligencia Artificial** (48 h): SENA, 2026
+- **Diseño de Páginas Web usando PHP y MySQL** (40 h): SENA, 2026
+- **English Does Work, niveles 1 al 6** (288 h): SENA, 2025–2026
 
 ```mermaid
 timeline
@@ -170,10 +192,12 @@ timeline
                        : Node.js y Express con MongoDB
                        : React y Tailwind CSS
     Móvil y nube : Flutter y Dart
-                 : Firebase y Cloud Functions
+                 : Firebase
     Ampliando el stack : Django y HTMX
                        : Spring Boot y Java
-                       : Docker e integración de IA
+                       : Integración de IA
+    Producción : Django y Laravel desplegados en Wasmer
+               : Gestor de la Fábrica de Software · SENA Empresa
 ```
 
 <br>
@@ -207,11 +231,11 @@ timeline
 <!-- ═══════════════ CONTACTO ═══════════════ -->
 ## 🤝 Hablemos
 
-¿Tienes una idea, un sistema que digitalizar o una vacante? Escríbeme.
+¿Tu empresa busca un aprendiz para contrato de aprendizaje, o tienes un sistema que digitalizar? Escríbeme.
 
 <div align="center">
 
-<a href="mailto:carloferreiraag@gmail.com"><img src="https://img.shields.io/badge/Gmail-carloferreiraag@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="mailto:aldemarferreira347@gmail.com"><img src="https://img.shields.io/badge/Gmail-aldemarferreira347@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://github.com/aldemarferreira347-creator"><img src="https://img.shields.io/badge/GitHub-aldemarferreira347--creator-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br><br>
