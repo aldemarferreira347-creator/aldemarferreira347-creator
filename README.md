@@ -42,6 +42,7 @@ Busco una empresa patrocinadora para mi **etapa productiva mediante contrato de 
 - Integración de pagos, correo y servicios de IA
 - Reportes exportables (PDF y Excel)
 - Despliegue en producción con HTTPS
+- Videos publicitarios de producto hechos con código
 
 </td>
 <td width="50%" valign="top">
@@ -93,6 +94,7 @@ Busco una empresa patrocinadora para mi **etapa productiva mediante contrato de 
 | **Django + HTMX** | Plataforma educativa con repetición espaciada (Leitner), 21 niveles y 2.577 preguntas |
 | **ReportLab · openpyxl · PDF/Excel** | Reportes y exportaciones con límites de memoria medidos |
 | **IA generativa (Gemini)** | Asistente para inmuebles y taller de depuración de código para estudiantes |
+| **HyperFrames + GSAP** | Video publicitario de EtapaPro: 12 escenas, personaje SVG animado con labios sincronizados, locución con IA (ElevenLabs) y subtítulos |
 | **Wasmer** | Despliegue en producción de los sistemas Django y Laravel, con correo SMTP y tareas programadas |
 
 </details>
@@ -164,6 +166,17 @@ App móvil donde varias barberías conviven con sus dueños, barberos y clientes
 
 `Flutter` `Dart` `Firebase` `Firestore` `TypeScript`
 
+### 🎬 EtapaPro · Video publicitario del sistema
+<a href="https://drive.google.com/file/d/12cDe-4UR-mLljEs0QGPy1y1iq09ePvhw/view"><img src="https://img.shields.io/badge/▶_Ver_video-Google_Drive-1A73E8?style=flat-square" alt="Ver video" /></a>
+
+Video de presentación de **EtapaPro**, el sistema de seguimiento de aprendices en etapa productiva que desarrollo en equipo en el SENA (419 commits propios).
+- 12 escenas en 1920×1080 a 30 fps, **hechas con código** (HTML, CSS y GSAP sobre HyperFrames)
+- Guion y elevator pitch propios
+- Personaje vectorial SVG animado con poses, parpadeo y **labios sincronizados con la voz**
+- 61 capturas reales del producto, locución con IA (ElevenLabs), subtítulos y efectos de sonido
+
+`HyperFrames` `GSAP` `SVG` `ElevenLabs` `ffmpeg`
+
 ### 📚 Aprendesoft · Plataformas de estudio
 Aprendo construyendo: para cada tecnología armo mi propia plataforma de estudio.
 - Currículo interactivo de **21 niveles y 2.577 preguntas** con repetición espaciada (método Leitner)
@@ -198,6 +211,7 @@ timeline
                        : Integración de IA
     Producción : Django y Laravel desplegados en Wasmer
                : Gestor de la Fábrica de Software · SENA Empresa
+    Comunicación : Videos publicitarios con HyperFrames y GSAP
 ```
 
 <br>
